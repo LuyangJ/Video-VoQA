@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Data and generated outputs
+/datasets/
+/outputs/
+
+# Archives
+*.zip
+
+# Local env
+.venv/
+.env
